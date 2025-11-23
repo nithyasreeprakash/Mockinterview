@@ -44,7 +44,7 @@ Please download the assets used in this projects from here : [Download](https://
 #### Clone this repository:
 
 ```
-git clone https://github.com/Vetrivel-VP/react-typescript-ai-mock-interview-november-2024.git
+git clone https://github.com/nithyasreeprakash/Mockinterview.git
 ```
 
 #### Navigate to the project directory:
@@ -110,9 +110,5 @@ VITE_FIREBASE_APP_ID=YOUR_API_KEY_REF
 
 # Author
 
-## Vetrivel Ravi
+## NITHYA SREE
 
-- Founder of Mahalakshmi Design Studioz
-- Full-Stack Web Developer with 7+ years of experience
-- YouTube Channel: [Vetrivel Ravi](https://www.youtube.com/@vetrivelravi)
-- Email: [vetrivelravi@example.com](vetrivelravi@example.com)
